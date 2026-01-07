@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeepRat — Links Oficiais</title>
+  <link rel="icon" type="image/x-icon" href="https://cdn.centralcart.com.br/stores/12698/theme/22137dc9-c107-4391-863a-f7cf45e592f7.jpg" />
+
+  <style>
+    *{ margin:0; padding:0; box-sizing:border-box; }
+    html, body{ height:100%; }
+    body{
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #e5e7eb;
+      background: url('https://cdn.centralcart.com.br/stores/12698/template_options/17221/background-image-106a335b.jpg') no-repeat center center fixed;
+      background-size: cover;
+      overflow-x: hidden;
+    }
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background: rgba(0,0,0,0.58);
+      z-index:-1;
+    }
+
+    .wrap{
+      min-height:100%;
+      display:grid;
+      place-items:center;
+      padding: 28px 16px;
+    }
+
+    .card{
+      width: min(520px, 100%);
+      background: rgba(17,17,17,0.78);
+      border: 1px solid rgba(255,255,255,0.10);
+      border-radius: 18px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 18px 50px rgba(0,0,0,0.55);
+      padding: 22px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .brand img.logo{
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      object-fit: cover;
+      flex: 0 0 auto;
+    }
+    .brand .text{
+      display:flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+    .brand .title{
+      display:flex;
+      align-items:center;
+      gap: 8px;
+      font-weight: 800;
+      letter-spacing: .2px;
+      font-size: 1.15rem;
+      line-height: 1.2;
+      margin: 0;
+    }
+    .badge{
+      width: 18px;
+      height: 18px;
+      filter: drop-shadow(0 0 2px rgba(255,255,255,.7));
+      flex: 0 0 auto;
+    }
+    .subtitle{
+      margin: 0;
+      color: rgba(229,231,235,0.82);
+      font-size: .95rem;
+    }
+
+    .notice{
+      margin-top: 14px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.10);
+      border-radius: 14px;
+      padding: 12px 12px;
+      display:flex;
+      gap: 10px;
+      align-items:flex-start;
+    }
+    .notice svg{ width:18px; height:18px; flex: 0 0 auto; margin-top: 2px; opacity: .95; }
+    .notice h2{
+      font-size: 1rem;
+      margin: 0 0 2px 0;
+      font-weight: 800;
+    }
+    .notice p{
+      margin: 0;
+      color: rgba(229,231,235,0.85);
+      font-size: .93rem;
+      line-height: 1.45;
+    }
+    .notice a.domain{
+      color: #c7d2fe;
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(199,210,254,0.55);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .notice a.domain:hover{
+      border-bottom-color: rgba(199,210,254,0.95);
+    }
+
+    .links{
+      display:flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .btn{
+      width: 100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap: 10px;
+      padding: 14px 14px;
+      border-radius: 14px;
+      text-decoration:none;
+      color:#fff;
+      font-weight: 800;
+      letter-spacing: .2px;
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: 0 14px 35px rgba(0,0,0,0.35);
+      transition: transform .15s ease, filter .15s ease;
+      user-select:none;
+    }
+    .btn:hover{ transform: translateY(-1px); filter: brightness(1.05); }
+    .btn:active{ transform: translateY(0); }
+
+    /* ícone padrão para todos os botões */
+    .btn svg{ width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+    .btn-telegram{
+      background: linear-gradient(135deg, rgba(0,136,204,0.98), rgba(0,96,168,0.98));
+    }
+    .btn-instagram{
+      background: linear-gradient(135deg, rgba(193,53,132,0.98), rgba(225,48,108,0.96));
+    }
+    .btn-site{
+      background: linear-gradient(135deg, rgba(76, 92, 255, 0.95), rgba(110, 57, 255, 0.92));
+    }
+
+    .fineprint{
+      margin-top: 14px;
+      text-align:center;
+      color: rgba(156,163,175,0.9);
+      font-size: .92rem;
+      line-height: 1.45;
+    }
+
+    .footer{
+      margin-top: 16px;
+      text-align:center;
+      color: rgba(156,163,175,0.85);
+      font-size: .9rem;
+    }
+
+    @media (max-width: 380px){
+      .card{ padding: 18px; }
+      .brand img.logo{ width: 42px; height: 42px; border-radius: 12px; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+    <section class="card" aria-label="DeepRat Links Oficiais">
+      <div class="brand">
+        <img class="logo" src="https://cdn.centralcart.com.br/stores/12698/theme/22137dc9-c107-4391-863a-f7cf45e592f7.jpg" alt="DeepRat" />
+        <div class="text">
+          <h1 class="title">
+            DeepRat
+            <img class="badge" src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" alt="Verificado" />
+          </h1>
+          <p class="subtitle">Links oficiais • Atendimento • Comunidade</p>
+        </div>
+      </div>
+
+      <!-- Aviso de domínio -->
+      <div class="notice" role="status" aria-live="polite">
+        <!-- ícone: info -->
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+          <path d="M12 16v-5"/>
+          <path d="M12 8h.01"/>
+        </svg>
+
+        <div>
+          <h2>Nosso domínio mudou</h2>
+          <p>
+            Para garantir acesso e segurança, utilize sempre o domínio oficial:
+            <a class="domain" href="https://www.deeprat.online/" target="_blank" rel="noopener">deeprat.online</a>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Botões estilo Linktree -->
+      <div class="links">
+        <a class="btn btn-site" href="https://www.deeprat.online/" target="_blank" rel="noopener">
+          <!-- ícone: site (globo) -->
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z"/>
+            <path d="M2 12h20"/>
+            <path d="M12 2a15 15 0 0 1 0 20"/>
+            <path d="M12 2a15 15 0 0 0 0 20"/>
+          </svg>
+          Acessar Site Oficial
+        </a>
+
+        <a class="btn btn-telegram" href="https://t.me/atendimento_deeprat" target="_blank" rel="noopener">
+          <!-- ícone: suporte (headset) -->
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21.8 5.3L3.7 12.2c-.8.3-.8 1.4.1 1.6l4.6 1.4 1.8 5.6c.2.7 1.1.9 1.6.4l2.7-2.8 5 3.6c.6.4 1.5.1 1.7-.6l3-14.8c.2-.8-.6-1.5-1.4-1.2z"
+                  stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9 15.2l10.7-8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          Atendimento no Telegram
+        </a>
+
+        <a class="btn btn-telegram" href="https://t.me/deeprathub" target="_blank" rel="noopener">
+          <!-- ícone: grupo (users) -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1792" viewBox="0 0 1920 1792">
+            <path fill="currentColor" d="M593 896q-162 5-265 128H194q-82 0-138-40.5T0 865q0-353 124-353q6 0 43.5 21t97.5 42.5T384 597q67 0 133-23q-5 37-5 66q0 139 81 256m1071 637q0 120-73 189.5t-194 69.5H523q-121 0-194-69.5T256 1533q0-53 3.5-103.5t14-109T300 1212t43-97.5t62-81t85.5-53.5T602 960q10 0 43 21.5t73 48t107 48t135 21.5t135-21.5t107-48t73-48t43-21.5q61 0 111.5 20t85.5 53.5t62 81t43 97.5t26.5 108.5t14 109t3.5 103.5M640 256q0 106-75 181t-181 75t-181-75t-75-181t75-181T384 0t181 75t75 181m704 384q0 159-112.5 271.5T960 1024T688.5 911.5T576 640t112.5-271.5T960 256t271.5 112.5T1344 640m576 225q0 78-56 118.5t-138 40.5h-134q-103-123-265-128q81-117 81-256q0-29-5-66q66 23 133 23q59 0 119-21.5t97.5-42.5t43.5-21q124 0 124 353m-128-609q0 106-75 181t-181 75t-181-75t-75-181t75-181t181-75t181 75t75 181" />
+          </svg>
+          Grupo no Telegram
+        </a>
+
+        <a class="btn btn-telegram" href="https://t.me/DEEPRATCHANNEL" target="_blank" rel="noopener">
+          <!-- ícone: canal (broadcast / megafone) -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="1792" height="1536" viewBox="0 0 1792 1536">
+            <path fill="currentColor" d="M1664 512q53 0 90.5 37.5T1792 640t-37.5 90.5T1664 768v384q0 52-38 90t-90 38q-417-347-812-380q-58 19-91 66t-31 100.5t40 92.5q-20 33-23 65.5t6 58t33.5 55t48 50T768 1438q-29 58-111.5 83T488 1532.5T356 1477q-7-23-29.5-87.5t-32-94.5t-23-89t-15-101t3.5-98.5T282 896H160q-66 0-113-47T0 736V544q0-66 47-113t113-47h480q435 0 896-384q52 0 90 38t38 90zm-128 604V162q-394 302-768 343v270q377 42 768 341" />
+          </svg>
+          Canal no Telegram
+        </a>
+
+        <a class="btn btn-telegram" href="https://t.me/Deepratbot" target="_blank" rel="noopener">
+          <!-- ícone: bot (robot) -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+            <g fill="none">
+              <path fill="#fff" d="M5 3.5a1.5 1.5 0 0 1-1 1.415V12l2.16 5.487L4 23c-1.1 0-2-.9-2-1.998v-7.004a2 2 0 0 1 1-1.728V4.915A1.5 1.5 0 1 1 5 3.5m25.05.05c0 .681-.44 1.26-1.05 1.468V12.2c.597.347 1 .994 1 1.73v7.01c0 1.1-.9 2-2 2l-2.94-5.68L28 11.93V5.018a1.55 1.55 0 1 1 2.05-1.468" />
+              <path fill="#fff" d="M11 4.5A1.5 1.5 0 0 1 12.5 3h7a1.5 1.5 0 0 1 .43 2.938c-.277.082-.57.104-.847.186l-3.053.904l-3.12-.908c-.272-.08-.56-.1-.832-.18A1.5 1.5 0 0 1 11 4.5" />
+              <path fill="#cdc4d6" d="M22.05 30H9.95C6.66 30 4 27.34 4 24.05V12.03C4 8.7 6.7 6 10.03 6h11.95C25.3 6 28 8.7 28 12.03v12.03c0 3.28-2.66 5.94-5.95 5.94" />
+              <path fill="#212121" d="M9.247 18.5h13.506c2.33 0 4.247-1.919 4.247-4.25A4.257 4.257 0 0 0 22.753 10H9.247A4.257 4.257 0 0 0 5 14.25a4.257 4.257 0 0 0 4.247 4.25m4.225 7.5h5.056C19.34 26 20 25.326 20 24.5s-.66-1.5-1.472-1.5h-5.056C12.66 23 12 23.674 12 24.5s.66 1.5 1.472 1.5" />
+              <path fill="#fff" d="M10.25 12C9.56 12 9 12.56 9 13.25v2.5a1.25 1.25 0 1 0 2.5 0v-2.5c0-.69-.56-1.25-1.25-1.25m11.5 0c-.69 0-1.25.56-1.25 1.25v2.5a1.25 1.25 0 1 0 2.5 0v-2.5c0-.69-.56-1.25-1.25-1.25" />
+            </g>
+          </svg>
+          Bot no Telegram
+        </a>
+
+        <a class="btn btn-instagram" href="https://www.instagram.com/deep_rat?igsh=NW80bzh4c2pibXNn" target="_blank" rel="noopener">
+          <!-- ícone: instagram (câmera) -->
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z"/>
+            <path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/>
+            <path d="M17.5 6.5h.01"/>
+          </svg>
+          Seguir no Instagram
+        </a>
+      </div>
+
+      <p class="fineprint">
+        Dica: salve esta página nos favoritos para encontrar sempre os links oficiais.
+      </p>
+
+      <div class="footer">
+        © {{ now().year if now is defined else "2026" }} DeepRat. Todos os direitos reservados.
+      </div>
+    </section>
+  </main>
+</body>
+</html>
